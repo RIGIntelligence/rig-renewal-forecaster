@@ -1,0 +1,22 @@
+{
+  "name": "@rig-os-agency/rig-renewal-forecaster",
+  "version": "0.1.0",
+  "private": false,
+  "main": "src/index.js",
+  "description": "RIGIntelligence modular operator-grade component \u2014 proof-backed, deterministic-before-agentic.",
+  "scripts": {
+    "test": "node test/smoke.js",
+    "engine": "node src/engine.js"
+  },
+  "dependencies": {},
+  "keywords": [
+    "rig",
+    "rig-os-agency",
+    "operator-grade",
+    "proof-packet"
+  ],
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  }
+}
